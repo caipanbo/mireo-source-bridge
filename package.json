@@ -1,0 +1,33 @@
+{
+  "name": "mireo-source-bridge",
+  "version": "1.0.0",
+  "description": "Universal music source converter (LX Music .js scripts & generic HTTP APIs) to Mireo Open Source API v1 with built-in Web Console",
+  "type": "module",
+  "main": "src/server.mjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "dev:web": "vite",
+    "build": "vite build",
+    "build:web": "vite build",
+    "emit-config": "node src/server.mjs --emit-config",
+    "cf:dev": "npx wrangler dev",
+    "cf:deploy": "npx wrangler deploy"
+  },
+  "dependencies": {
+    "@edgeone/pages-blob": "^0.0.21"
+  },
+  "devDependencies": {
+    "@headlessui/react": "^2.2.10",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "echarts": "^6.1.0",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.4"
+  }
+}
