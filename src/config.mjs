@@ -34,7 +34,7 @@ loadDotEnv();
 export const CONFIG = {
   host: process.env.HOST || "0.0.0.0",
   port: Number(process.env.PORT || 8787),
-  dataDir: path.resolve(process.cwd(), process.env.DATA_DIR || "./data"),
+  dataDir: path.resolve(process.cwd(), process.env.DATA_DIR || "/tmp/data"),
   publicBaseUrl: (process.env.PUBLIC_BASE_URL || "http://127.0.0.1:8787").replace(/\/+$/, ""),
   adminPassword: process.env.ADMIN_PASSWORD || "",
   sessionSecret: process.env.SESSION_SECRET || "",
